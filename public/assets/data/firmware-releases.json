@@ -4,6 +4,14 @@
     "files": [],
     "children": [
       {
+        "name": "v2.22",
+        "files": [
+          {"name": "AM32_AT32DEV_F421_2.22.hex", "url": "/assets/firmwares/v2.22/AM32_AT32DEV_F421_2.22.hex"}
+        ],
+        "children": [],
+        "prerelease": false
+      },
+      {
         "name": "v2.20",
         "files": [
           {"name": "AM32_BOTDRIVE_F421_2.20.hex", "url": "/assets/firmwares/v2.20/AM32_BOTDRIVE_F421_2.20.hex"}
